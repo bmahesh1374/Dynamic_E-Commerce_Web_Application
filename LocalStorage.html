@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head> </head>
+  <body>
+    <h1>Local Storage in JavaScript</h1>
+    <button onclick="fnUpdate()">Update</button>
+    <button onclick="fnDisplay()">Display</button>
+    <button onclick="fnRemove()">Remove</button>
+    <script>
+      function fnInsert() {
+        localStorage.setItem(
+          "data",
+          JSON.stringify({ name: "mahesh", gender: "male" })
+        );
+      }
+      fnInsert();
+      function fnUpdate() {
+        localStorage.setItem("name", "Bokkemolla");
+      }
+      function fnDisplay() {
+        var value = localStorage.getItem("data");
+        value = JSON.parse(value);
+        console.log(value.name);
+      }
+      function fnRemove() {
+        localStorage.removeItem("name");
+      }
+    </script>
+  </body>
+</html>

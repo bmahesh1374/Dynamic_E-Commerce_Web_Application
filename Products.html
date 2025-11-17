@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products Page</title>
+    <link rel="stylesheet" href="Products.css" />
+  </head>
+  <body onload="createCard(JSON.parse(localStorage.getItem('products')))">
+    <header>
+      <section class="brandName">
+        <h1>Super Mart</h1>
+      </section>
+      <section class="menus">
+        <a href="Home.html">Home</a>
+        <a href="Products.html">Products</a>
+        <a href="Cart.html">Cart</a>
+        <a href="">ContactUs</a>
+        <button>Logout</button>
+      </section>
+    </header>
+    <main>
+      <section class="categories">
+        <div onclick="filterProducts('all')">
+          <img
+            src="https://cdn.textstudio.com/output/sample/normal/9/2/0/5/all-logo-73-5029.png"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>All</h3>
+        </div>
+        <div onclick="filterProducts('electronics')">
+          <img
+            src="https://www.vcqru.com/NewContent/front-assets/img/electronics-electricals-md.jpg"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>Electronics</h3>
+        </div>
+        <div onclick="filterProducts(`men's clothing`)">
+          <img
+            src="https://images.jdmagicbox.com/quickquotes/listicle/listicle_1707398899484_1h0ta_847x400.jpg"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>Mens</h3>
+        </div>
+        <div onclick="filterProducts(`women's clothing`)">
+          <img
+            src="https://img3.stockfresh.com/files/w/wavebreak_media/m/65/2735150_stock-photo-woman-looking-at-price-tag-while-holding-clothes-at-the-shopping-mall.jpg"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>Womens</h3>
+        </div>
+        <div onclick="filterProducts('kids')">
+          <img
+            src="https://littlemuffet.com/cdn/shop/files/LM_Aug_2335829_84fb25b2-3986-4351-a3b9-251a9108f077.jpg?v=1715598188"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>Kids</h3>
+        </div>
+        <div onclick="filterProducts('furniture')">
+          <img
+            src="https://www.orangetree.in/cdn/shop/articles/Living-and-dining_1_1_1100x_08a44e99-1855-4516-ab82-86bbc86b74a3.jpg?v=1722849622"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>Furniture</h3>
+        </div>
+        <div onclick="filterProducts('cosmetic')">
+          <img
+            src="https://indian-retailer.s3.ap-south-1.amazonaws.com/s3fs-public/2024-10/Unveiling%20Top%207%20Cosmetic%20Brands%20in%20India%20with%20Upcoming%20Trends.jpg"
+            alt="img"
+            width="70"
+            height="70"
+          />
+          <h3>Cosmetics</h3>
+        </div>
+      </section>
+      <section class="products"></section>
+    </main>
+    <script src="Products.js"></script>
+  </body>
+</html>
